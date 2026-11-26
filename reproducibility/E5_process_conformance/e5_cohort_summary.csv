@@ -1,0 +1,3 @@
+cohort,cases,mean_deviation_score,median_deviation_score,lightweight_anomalies,mean_trace_fitness,median_trace_fitness,non_fitting_traces,mean_missing_tokens,mean_remaining_tokens
+Normal,140,0.0,0.0,0,1.0,1.0,0,0.0,0.0
+Post-injection,60,0.7833333333333333,0.0,24,0.9061111111111111,1.0,24,0.5,0.5

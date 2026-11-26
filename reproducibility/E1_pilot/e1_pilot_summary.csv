@@ -1,0 +1,9 @@
+,mean,std
+detection_precision,1.0,0.0
+detection_recall,1.0,0.0
+detection_f1,1.0,0.0
+feature_precision,0.25,0.0
+feature_recall,1.0,0.0
+feature_f1,0.4,0.0
+rcei,1.0,0.0
+execution_seconds,0.44662435799837114,0.13917712288347325

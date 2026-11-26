@@ -1,0 +1,6 @@
+scenario,cases,mean_deviation_score,lightweight_detected,mean_trace_fitness,non_fitting_traces,mean_missing_tokens,mean_remaining_tokens
+A_Normal,20,0.0,0,1.0,0,0.0,0.0
+B_Missing_Activity,20,1.0,20,0.8,20,1.0,1.0
+C_Out_Of_Order,20,1.0,20,0.8333333333333334,20,1.0,1.0
+D_Temporal_Delay_Only,20,1.0,20,1.0,0,0.0,0.0
+E_Combined_Deviation,20,3.0,20,0.6,20,2.0,2.0

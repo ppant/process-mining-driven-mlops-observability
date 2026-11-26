@@ -1,0 +1,48 @@
+# Core Python scientific stack
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+scipy==1.14.1
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Time series & drift detection
+ruptures==1.1.9           # PELT, dynamic programming algorithms
+statsmodels==0.14.3       # Granger, statistical tests
+
+# Neural networks & causal inference
+torch==2.4.0              # MLP causal drift detection
+torchvision==0.19.0
+shap==0.46.0              # optional: explainability of MLP causality
+
+# Process mining and conformance checking
+pm4py==2.7.11.12          # main process mining library
+networkx==3.3
+graphviz==0.20.3          # for process model visualization
+
+# Experiment orchestration / utilities
+tqdm==4.66.5
+pyyaml==6.0.2
+joblib==1.4.2
+notebook==7.2.2
+jupyterlab==4.2.5
+
+# Azure ML SDK (local + future integration)
+azureml-core==1.56.0
+azureml-pipeline-core==1.56.0
+azureml-dataprep==5.0.4
+azureml-defaults==1.56.0
+
+# Logging / Observability
+opencensus-ext-azure==1.1.9   # to send logs/metrics to Azure Monitor
+loguru==0.7.2
+
+# Optional: visualization dashboards
+plotly==5.24.0
+dash==2.18.1
+
+# Testing & linting (for clean reproducible research code)
+pytest==8.3.3
+black==24.8.0
+flake8==7.1.1
+

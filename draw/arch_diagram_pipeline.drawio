@@ -1,0 +1,68 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Page-1" id="ijuJ9fQUxdrRyE189yXQ">
+    <mxGraphModel dx="1426" dy="759" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-44" edge="1" parent="1" source="ksKXO0Ie_FMVPwQ6fQQM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="95" y="480" />
+            </Array>
+            <mxPoint x="280" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;direction=south;arcSize=23;fillColor=#D3D3D3;strokeWidth=1;perimeterSpacing=0;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Stream&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;--------------------&lt;/div&gt;&lt;div&gt;Time-Series Data&lt;/div&gt;&lt;div&gt;Feature Space&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="30" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="zTJ9pouUE31BYYtAOhCk-8" edge="1" parent="1" source="ksKXO0Ie_FMVPwQ6fQQM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="ksKXO0Ie_FMVPwQ6fQQM-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;direction=south;arcSize=23;fillColor=#E6F0FA;strokeColor=default;" value="&lt;div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Causal Drift Detection Engine&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;PELT Segmentation&lt;/div&gt;&lt;div&gt;MLP-Based Causal Modeling&lt;/div&gt;&lt;div&gt;Drift Points + Explanations&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="114" width="219" x="281" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="zTJ9pouUE31BYYtAOhCk-7" edge="1" parent="1" source="ksKXO0Ie_FMVPwQ6fQQM-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ksKXO0Ie_FMVPwQ6fQQM-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="480" />
+              <mxPoint x="680" y="480" />
+              <mxPoint x="680" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;direction=south;arcSize=23;fillColor=#D3D3D3;strokeColor=default;" value="&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;MLOps Pipeline&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;--------------------------------&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;font-size: 15px; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;font-size: 15px; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;font&gt;Ingest&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Validate&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Train&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Evaluate&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Deplo&lt;/font&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;y&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="209" x="281" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.649;entryY=1.005;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="303.9860000000001" as="sourcePoint" />
+            <mxPoint x="279.9000000000001" y="303.9860000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;direction=south;arcSize=23;fillColor=#FFF2E6;strokeColor=default;" value="&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Process-Aware Observability&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;--------------------------------&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 15px; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;font&gt;Drift–Process Alignment&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Deviation Metrics&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Monitoring Signals&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="118.36" width="227" x="570" y="243.82" as="geometry" />
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;direction=south;arcSize=23;fillColor=#EAF6EA;strokeColor=default;" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Adaptive Control (MAPE-K)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;--------------------------------&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;font-size: 15px; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;font&gt;Monitor&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Analyze&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Plan&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Execute&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Knowledge Base&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150.18" width="221" x="879" y="227.91" as="geometry" />
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.453;entryY=0.992;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=5;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="301" as="sourcePoint" />
+            <mxPoint x="878.9120000000003" y="301.14508000000023" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksKXO0Ie_FMVPwQ6fQQM-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.02;entryY=0.604;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;strokeWidth=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="490" />
+              <mxPoint x="960" y="605" />
+              <mxPoint x="360.07" y="605.3" />
+            </Array>
+            <mxPoint x="960" y="380" as="sourcePoint" />
+            <mxPoint x="360.002" y="546.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
